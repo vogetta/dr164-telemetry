@@ -1,0 +1,26 @@
+{
+  "name": "modbus-dr164-telemetria",
+  "version": "3.0.0",
+  "description": "Industrial telemetry for WEG CFW500 drives and SSW07 soft-starters over USR-DR164 Modbus gateways: TCP server, PostgreSQL, MQTT and web dashboard",
+  "license": "MIT",
+  "author": "EletroVOG (VOG Ind. e Comércio de Equipamentos Ltda.)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "NODE_ENV=development npm --prefix frontend install --include=dev --legacy-peer-deps && npm --prefix frontend run build"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "mqtt": "^5.10.1",
+    "nodemailer": "^9.0.3",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.20.2",
+    "pg": "^8.11.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
